@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IVGSPlugin/IVGSPlugin.csproj" />
+  <Project Path="IVGSTest/IVGSTest.csproj" />
+</Solution>

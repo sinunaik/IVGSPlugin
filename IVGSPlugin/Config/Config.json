@@ -1,0 +1,12 @@
+﻿{
+  "Version": "1.0.0",
+  "Mode": "Development",
+  "IVGSExePath": "",
+  "PythonExePath": "",
+  "BackendScript": "",
+  "PipeName": "IVGS_PIPE",
+  "AutoLaunch": true,
+  "ConnectionTimeout": 5000,
+  "LogEnabled": true,
+  "LogPath": "Logs\\IVGS.log"
+}
